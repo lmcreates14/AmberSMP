@@ -9,7 +9,7 @@
 
 ## `mc.ambersmp.eu`
 
-**[🌐 Visit the website](https://lmcreates14.github.io/AmberSMP/)** • **[👑 Meet the staff](https://lmcreates14.github.io/AmberSMP/staff.html)** • **[📜 Rules](https://lmcreates14.github.io/AmberSMP/rules.html)** • **[🎬 Content & streams](https://lmcreates14.github.io/AmberSMP/content.html)**
+**[🌐 Visit the website](https://lmcreates14.github.io/AmberSMP/)** • **[👑 Meet the staff](https://lmcreates14.github.io/AmberSMP/staff.html)** • **[📜 Rules](https://lmcreates14.github.io/AmberSMP/rules.html)** • **[💬 Discord](https://discord.gg/fxW3XdDX48)** • **[🎬 Content & streams](https://lmcreates14.github.io/AmberSMP/content.html)**
 
 </div>
 
@@ -78,4 +78,4 @@ Amber SMP is a brand-new survival server where the world is shaped by its player
 
 ---
 
-<div align="center"><sub>Alpha 0.8 • Managed by xRayvex, We are not affiliated with Mojang Studios or Microsoft.</sub></div>
+<div align="center"><sub>Alpha 0.9 • Managed by xRayvex, We are not affiliated with Mojang Studios or Microsoft.</sub></div>

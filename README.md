@@ -78,4 +78,4 @@ Amber SMP is a brand-new survival server where the world is shaped by its player
 
 ---
 
-<div align="center"><sub>Alpha 0.6 • Managed by xRayvex, We are not affiliated with Mojang Studios or Microsoft.</sub></div>
+<div align="center"><sub>Alpha 0.8 • Managed by xRayvex, We are not affiliated with Mojang Studios or Microsoft.</sub></div>

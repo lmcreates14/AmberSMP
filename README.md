@@ -75,3 +75,7 @@ Amber SMP is a brand-new survival server where the world is shaped by its player
 - `20` Follow Discord ToS
 - `21` Respect Staff Decisions
 - `22` Rule Changes — *Server admins have the right to change any rule at any time without notifying members.*
+
+---
+
+<div align="center"><sub>Alpha 0.5 • Managed by xRayvex, We are not affiliated with Mojang Studios or Microsoft.</sub></div>
